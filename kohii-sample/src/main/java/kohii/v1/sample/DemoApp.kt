@@ -99,10 +99,7 @@ class DemoApp : Application() {
     jsonAdapter.fromJson(assets.open("medias.json").source().buffer()) ?: emptyList()
   }
 
-  val youtubeApiKey: String by lazy(NONE) {
-    val keyId = resources.getIdentifier("google_api_key", "string", packageName)
-    return@lazy if (keyId > 0) getString(keyId) else BuildConfig.YT_API_KEY
-  }
+  val youtubeApiKey: String = "0000"
 
   val demoItems by lazy(NONE) {
     val youtubeDemos: Collection<DemoItem> =

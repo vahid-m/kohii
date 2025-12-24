@@ -43,7 +43,7 @@ open class Kohii constructor(
   private constructor(context: Context) : this(Master[context])
 
   companion object {
-    private val capsule = Capsule(::Kohii)
+    private val capsule = Capsule<Kohii, Context>(::Kohii)
 
     @JvmStatic // convenient static call for Java
     operator fun get(context: Context) = capsule.get(context)

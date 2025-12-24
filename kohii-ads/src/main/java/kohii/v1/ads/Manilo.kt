@@ -146,7 +146,7 @@ class Manilo(
   )
 
   companion object {
-    private val capsule = Capsule(::Manilo)
+    private val capsule = Capsule<Manilo, Context>(::Manilo)
 
     operator fun get(context: Context): Manilo = capsule.get(context)
 

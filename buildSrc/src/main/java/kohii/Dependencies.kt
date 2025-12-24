@@ -65,16 +65,6 @@ object Libs {
     const val mockitoKotlin = "com.nhaarman.mockitokotlin2:mockito-kotlin:2.1.0"
   }
 
-  object Kotlin {
-    private const val version = "1.6.21"
-
-    const val stdlibJdk7 = "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$version"
-    const val stdlibJdk8 = "org.jetbrains.kotlin:kotlin-stdlib-jdk8:$version"
-    const val reflect = "org.jetbrains.kotlin:kotlin-reflect:$version"
-    const val gradlePlugin = "org.jetbrains.kotlin:kotlin-gradle-plugin:$version"
-    const val extensions = "org.jetbrains.kotlin:kotlin-android-extensions:$version"
-    const val coroutinesCore = "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.6.4"
-  }
 
   object AndroidX {
     const val activityKtx = "androidx.activity:activity-ktx:1.5.1"
@@ -142,8 +132,8 @@ object Libs {
     // beta4 breaks the overlay demo ...
     const val constraintLayout = "androidx.constraintlayout:constraintlayout:2.1.4"
 
-    const val core = "androidx.core:core:1.8.0"
-    const val coreKtx = "androidx.core:core-ktx:1.8.0"
+    const val core = "androidx.core:core:21.0.0"
+    const val coreKtx = "androidx.core:core-ktx:21.0.0"
 
     object Lifecycle {
       private const val version = "2.2.0"

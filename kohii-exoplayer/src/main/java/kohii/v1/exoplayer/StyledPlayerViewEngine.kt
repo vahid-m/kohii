@@ -39,7 +39,7 @@ open class StyledPlayerViewEngine constructor(
   private constructor(context: Context) : this(Master[context])
 
   companion object {
-    private val capsule = Capsule(::StyledPlayerViewEngine)
+    private val capsule = Capsule<StyledPlayerViewEngine, Context>(::StyledPlayerViewEngine)
 
     @JvmStatic // convenient static call for Java
     operator fun get(context: Context) = capsule.get(context)

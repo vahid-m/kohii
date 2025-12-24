@@ -39,13 +39,13 @@ class Latte private constructor(
   private constructor(context: Context) : this(Master[context])
 
   companion object {
-    private val capsule = Capsule(::Latte)
+    private val capsule = Capsule<Latte, Context>(::Latte)
 
     @JvmStatic
-    operator fun get(context: Context) = capsule.get(context)
+    operator fun get(context: Context): Latte = capsule.get(context)
 
     @JvmStatic
-    operator fun get(fragment: Fragment) = capsule.get(fragment.requireContext())
+    operator fun get(fragment: Fragment): Latte = capsule.get(fragment.requireContext())
   }
 
   override fun prepare(manager: Manager) {

@@ -37,6 +37,9 @@ class MainAdapter(
   val manager: Manager,
   private val items: List<Item>,
 ) : Adapter<BaseViewHolder>() {
+  private val TYPE_NORMAL = R.layout.holder_nested_normal
+  private val TYPE_LIST = R.layout.holder_nested_recyclerview
+
   override fun onCreateViewHolder(
     parent: ViewGroup,
     viewType: Int,
@@ -107,7 +110,5 @@ class MainAdapter(
 
   companion object {
     const val STATE_KEY = "${BuildConfig.APPLICATION_ID}::nested::state"
-    private val TYPE_NORMAL = R.layout.holder_nested_normal
-    private val TYPE_LIST = R.layout.holder_nested_recyclerview
   }
 }
